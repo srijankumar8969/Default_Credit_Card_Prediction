@@ -69,7 +69,7 @@ with col1:
 with col2:
     st.markdown("**ROC Curve**")
     fig, ax = plt.subplots(figsize=(6, 5))
-    RocCurveDisplay.from_predictions(y_test, y_prob, name='LightGBM (Tuned)', ax=ax, color='teal')
+    RocCurveDisplay.from_predictions(y_test, y_prob, name='LightGBM (Tuned)', ax=ax, curve_kwargs={'color': 'teal'})
     ax.plot([0, 1], [0, 1], 'k--', label='Random classifier')
     ax.set_title('ROC Curve — LightGBM (Tuned)')
     ax.legend()
