@@ -1,4 +1,4 @@
-# 🏦 Credit Card Default Prediction
+# Credit Card Default Prediction
 
 A machine learning project to predict whether a credit card client will default on their next payment, based on demographic information, credit history, and payment behaviour.
 
